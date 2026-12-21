@@ -1,3 +1,7 @@
+## 2026.12.21.13
+
+[Änderungen auf GitHub](https://github.com/vitals5/server/commit/8c3836b70e5081d3bddc14c284dba2a0025b1d82)
+
 ## 2026.12.21.11
 
 - Home Assistant erkennt Updates jetzt auch beim Wechsel von einstelligen zu mehrstelligen Buildnummern. Die Buildnummer steht nach einem Punkt.
