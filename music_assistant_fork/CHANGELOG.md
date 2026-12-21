@@ -1,0 +1,12 @@
+## 2026.12.21.11
+
+- Home Assistant erkennt Updates jetzt auch beim Wechsel von einstelligen zu mehrstelligen Buildnummern. Die Buildnummer steht nach einem Punkt.
+- Diese Version enthält die verbesserte Drumbeat-Suche aus Build 10. Einstellungen bleiben erhalten.
+
+## 2026.12.21-10
+
+- Die Intro-Suche prüft vier aufeinanderfolgende Kick- oder Snare-Schläge. Rhythmische Melodien und kurze Klicks lösen seltener einen falschen Einstieg aus.
+
+## 2026.12.21-9
+
+- Der Zugang über Home Assistant verwendet den Ingress-Port 8094 für die automatische Anmeldung.
