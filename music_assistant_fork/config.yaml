@@ -1,5 +1,5 @@
 name: "Music Assistant (Dev Fork)"
-version: "2026.12.22.16"
+version: "2026.12.22.17"
 slug: "music_assistant_fork"
 description: "Automatischer Dev-Build aus eigenem Music-Assistant-Fork (Manual Skip Crossfade)"
 arch:
