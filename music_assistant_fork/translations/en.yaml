@@ -1,0 +1,10 @@
+configuration:
+  log_level:
+    name: Log Level
+    description: "Set the (global) log level (only enable debug when needed)."
+  provider_repo:
+    name: Provider repository
+    description: "Load custom providers from a GitHub repository: owner/repo (default branch), owner/repo@ref (branch, tag, or commit), or owner/repo@pr-<number>. Multiple repositories can be separated by commas or spaces. Leave empty to load none."
+  safe_mode:
+    name: Safe mode
+    description: "Start Music Assistant in safe mode (core controllers only, no providers) to troubleshoot issues."

@@ -17,3 +17,11 @@ panel_icon: mdi:music-box-multiple
 map:
   - media:rw
   - share:rw
+options:
+  log_level: info
+  provider_repo: ""
+  safe_mode: false
+schema:
+  log_level: list(debug|info|warning|error)
+  provider_repo: str?
+  safe_mode: bool

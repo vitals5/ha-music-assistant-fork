@@ -1,0 +1,10 @@
+configuration:
+  log_level:
+    name: Log-Level
+    description: "Globales Log-Level festlegen (Debug nur bei Bedarf aktivieren)."
+  provider_repo:
+    name: Provider-Repository (eigene Erweiterungen)
+    description: "Lädt eigene Provider/Erweiterungen aus einem GitHub-Repository: owner/repo (Standard-Branch), owner/repo@ref (Branch, Tag oder Commit) oder owner/repo@pr-<Nummer>. Mehrere Repositories können durch Komma oder Leerzeichen getrennt werden. Leer lassen, um keine zu laden."
+  safe_mode:
+    name: Abgesicherter Modus (Safe Mode)
+    description: "Startet Music Assistant im abgesicherten Modus (nur Kern-Controller, ohne Provider) zur Fehlersuche."
